@@ -1,0 +1,292 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: #090016;
+  color: white;
+}
+
+.award-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 15%, #54208e 0%, transparent 45%),
+    radial-gradient(ellipse at 10% 70%, #161b75 0%, transparent 40%),
+    #090016;
+}
+
+.stars {
+  text-align: center;
+  padding: 15px;
+  color: #ffd66b;
+  letter-spacing: 12px;
+  font-size: 22px;
+}
+
+.award-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  border-bottom: 1px solid #ffffff20;
+  background: #ffffff08;
+}
+
+.award-nav h2 {
+  color: #ffd77c;
+  font-size: 18px;
+}
+
+.award-nav span {
+  font-size: 11px;
+  color: #c5b1ef;
+  letter-spacing: 2px;
+}
+
+.award-hero {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 25px;
+  text-align: center;
+}
+
+.edition {
+  color: #ffd36c;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.award-hero > h1 {
+  font-size: clamp(65px, 11vw, 125px);
+  font-weight: 900;
+  line-height: .95;
+  margin: 25px 0;
+  color: #fff;
+  text-shadow: 0 0 35px #a65aff99;
+}
+
+.award-hero > h1 span {
+  display: block;
+  background: linear-gradient(90deg, #ffe18b, #ff8bd7, #9d8cff);
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  color: #d1c1ed;
+  font-size: 17px;
+  margin-bottom: 55px;
+}
+
+.confetti {
+  font-size: 55px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.legend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.legend-card {
+  padding: 35px 20px;
+  border-radius: 25px;
+  position: relative;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.legend-card:hover {
+  transform: translateY(-12px) scale(1.02);
+}
+
+.gold {
+  background: linear-gradient(145deg, #67420a, #f4b82e 45%, #5a2a0b);
+  box-shadow: 0 0 35px #ffbc3555;
+}
+
+.purple {
+  background: linear-gradient(145deg, #361276, #a34be5 50%, #35105f);
+  box-shadow: 0 0 35px #ad57ff55;
+}
+
+.crown {
+  font-size: 42px;
+}
+
+.medal {
+  font-size: 70px;
+  margin: 12px;
+}
+
+.legend-card h2 {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.legend-card p {
+  margin: 12px 0 20px;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.award {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #ffffff20;
+  border: 1px solid #ffffff60;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.versus {
+  position: relative;
+  z-index: 1;
+  width: 60px;
+  height: 60px;
+  margin: -30px auto 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ff3d9a;
+  border: 5px solid #090016;
+  font-weight: 900;
+  box-shadow: 0 0 25px #ff3d9a;
+}
+
+.flop-section {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 45px 20px;
+  border-radius: 25px;
+  border: 2px dashed #ff5b9c;
+  background: linear-gradient(120deg, #46102c, #23103e, #46102c);
+  box-shadow: 0 0 40px #ff278b30;
+}
+
+.small-heading {
+  color: #ffb0d1;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.sad-emoji {
+  font-size: 65px;
+  margin: 15px;
+  animation: shake 2s infinite;
+}
+
+.flop-section h2 {
+  font-size: 28px;
+}
+
+.flop-section h1 {
+  font-size: clamp(55px, 9vw, 90px);
+  font-weight: 900;
+  color: #ff79ac;
+  text-shadow: 0 0 30px #ff328c;
+}
+
+.flop-section p {
+  color: #e3c9df;
+  margin: 12px 0;
+}
+
+.flop-award {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 22px;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #a32d64, #6424a0);
+  color: white;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.final-message {
+  margin: 55px auto 30px;
+}
+
+.final-message h2 {
+  font-size: 28px;
+  color: #ffd77c;
+  margin-bottom: 15px;
+}
+
+.final-message p {
+  color: #d8c9ee;
+  line-height: 1.8;
+}
+
+.clap-button {
+  border: none;
+  padding: 18px 35px;
+  margin: 25px;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #ffb52e, #ff4ca5);
+  color: #240b35;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 0 30px #ff6bbd66;
+  transition: .2s;
+}
+
+.clap-button:hover {
+  transform: scale(1.08);
+}
+
+footer {
+  padding: 35px 10px;
+  border-top: 1px solid #ffffff20;
+  color: #a99ac8;
+  font-size: 10px;
+  letter-spacing: 2px;
+  line-height: 2.2;
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px) rotate(8deg); }
+}
+
+@keyframes shake {
+  0%, 90%, 100% { transform: rotate(0); }
+  93% { transform: rotate(-12deg); }
+  96% { transform: rotate(12deg); }
+}
+
+@media(max-width: 650px) {
+  .legend-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .award-nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .award-hero {
+    padding: 45px 16px;
+  }
+
+  .edition {
+    font-size: 10px;
+  }
+}
