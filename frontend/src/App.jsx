@@ -1,9 +1,23 @@
-
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
 
 function App() {
   const [claps, setClaps] = useState(0)
+  const [users, setUsers] = useState([])
+  const [apiStatus, setApiStatus] = useState('loading')
+
+  useEffect(() => {
+    fetch('/api/users')
+      .then((response) => {
+        if (!response.ok) throw new Error('API request failed')
+        return response.json()
+      })
+      .then((data) => {
+        setUsers(data)
+        setApiStatus('connected')
+      })
+      .catch(() => setApiStatus('unavailable'))
+  }, [])
 
   return (
     <div className="award-page">
@@ -67,6 +81,19 @@ function App() {
             Apun abhi tutorial mode mein hai! 🚀
           </p>
         </div>
+
+        <section className="live-data" aria-live="polite">
+          <h2>LIVE DATABASE CONNECTION</h2>
+          <p>API status: {apiStatus === 'connected' ? 'Connected' : apiStatus === 'loading' ? 'Checking…' : 'Unavailable'}</p>
+          {apiStatus === 'connected' && (
+            <ul>
+              {users.map((user) => (
+                <li key={user.id}>{user.name} — {user.email}</li>
+              ))}
+            </ul>
+          )}
+          {apiStatus === 'unavailable' && <p>Backend/database is not reachable yet.</p>}
+        </section>
 
         <button
           className="clap-button"
